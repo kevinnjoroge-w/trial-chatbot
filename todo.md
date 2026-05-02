@@ -85,7 +85,7 @@
 
 ## Phase 11: Testing (Optional)
 - [ ] Write vitest tests for document parsers
-- [ ] Write vitest tests for chunker
+- [x] Write vitest tests for chunker (10/10 tests passing)
 - [ ] Write vitest tests for embedder
 - [ ] Write vitest tests for vector search
 - [ ] Write vitest tests for tRPC procedures
